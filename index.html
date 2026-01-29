@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rover Remote Control</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="hero">
+        <img src="Image/image.jpg" alt="Rover Remote Control" class="hero-image" />
+        <div class="hero-content">
+          <h1>Rover Remote Control</h1>
+          <p class="subtitle">Pixhawk + Raspberry Pi rover control system</p>
+        </div>
+      </header>
+
+      <section class="video">
+        <h2>Demo Video</h2>
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube.com/embed/pDs0UOT2DJs"
+            title="Rover Remote Control Demo"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </section>
+
+      <section class="description">
+        <h2>Project Description</h2>
+        <p>
+          This program automates a two-wheel vehicle using a Pixhawk controller that drives a BLDC motor.
+          It implements differential (track-style) control, processes two camera video streams, runs
+          automatic missions, switches relay modules on and off, turns a front-mounted pan/tilt camera,
+          and provides other useful functions. It also displays battery status from a separate ADC
+          (external to the flight controller), enabling monitoring of multiple battery voltages.
+          The system uses a PX4 flight controller and a Raspberry Pi (4 GB).
+        </p>
+      </section>
+
+      <section class="features">
+        <h2>Key Features</h2>
+        <ul>
+          <li>Dual camera streaming with resolution selector and fullscreen mode.</li>
+          <li>Manual keyboard driving with differential control and adjustable speed.</li>
+          <li>Pixhawk control via MAVLink: connect, manual/auto modes, arm/disarm.</li>
+          <li>RC channel override for direct motor and drive control.</li>
+          <li>GPS status display (satellites, latitude, longitude).</li>
+          <li>Four-channel battery voltage monitoring via Arduino Mega (ADC).</li>
+          <li>Four relay channels for external modules.</li>
+          <li>Two servo position controls for actuators (e.g., pan/tilt camera).</li>
+        </ul>
+      </section>
+
+      <footer class="footer">
+        <p>#Pixhawk #PX4 #RaspberryPi #MAVLink #Rover #Robotics #BLDC #RemoteControl #ComputerVision</p>
+      </footer>
+    </main>
+  </body>
+</html>
